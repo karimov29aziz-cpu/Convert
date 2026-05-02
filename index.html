@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    
+    <div class="container">
+        
+        <h1 class="text-center">
+            Currency Converter
+        </h1>
+        
+        <form class="js-form d-flex gap-3">
+            <input class="js-input form-control w-50" type="number" min="1" required placeholder="Pulni kiritig">
+            <select class="js-select form-select w-50" aria-label="Default select example">
+                <option value="11950">USD</option>
+                <option value="13982">EUR</option>
+                <option value="159">RUB</option>
+            </select>
+            
+            <button class="js-btn btn btn-primary w-25">
+                Convert
+            </button>
+        </form>
+        
+        <output class="js-result mt-5 fs-1">
+           00
+        </output>
+        
+    </div>
+    
+    
+    
+    <script src="./main.js"></script>
+</body>
+</html>
